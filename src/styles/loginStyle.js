@@ -1,0 +1,218 @@
+import { StyleSheet, Dimensions } from "react-native";
+
+const { width, height } = Dimensions.get("window");
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: "#F5F7FA",
+  },
+  content: {
+    flex: 1,
+    paddingHorizontal: 24,
+    paddingTop: 60,
+    paddingBottom: 40,
+  },
+  header: {
+    marginBottom: 40,
+  },
+  title: {
+    fontSize: 32,
+    fontWeight: "bold",
+    color: "#00B894",
+    marginBottom: 8,
+    textAlign: "center",
+  },
+  subtitle: {
+    fontSize: 16,
+    color: "#888",
+    lineHeight: 22,
+  },
+  form: {
+    marginBottom: 15,
+  },
+  inputContainer: {
+    marginBottom: 6,
+  },
+  label: {
+    fontSize: 16,
+    color: "#333",
+    marginBottom: 8,
+    fontWeight: "500",
+  },
+  inputWrapper: {
+    flexDirection: "row",
+    alignItems: "center",
+    backgroundColor: "#FFFFFF",
+    borderRadius: 12,
+    paddingHorizontal: 16,
+    paddingVertical: 4,
+    borderWidth: 1,
+    borderColor: "#E0E0E0",
+    shadowColor: "#000",
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.06,
+    shadowRadius: 3,
+    elevation: 2,
+  },
+  inputWrapperError: {
+    borderColor: "#FF6B6B",
+    backgroundColor: "#FFF5F5",
+  },
+  inputIcon: {
+    marginRight: 12,
+  },
+  input: {
+    flex: 1,
+    fontSize: 16,
+    color: "#333",
+    paddingVertical: 16,
+  },
+  inputError: {
+    color: "#FF6B6B",
+  },
+  errorText: {
+    color: "#FF6B6B",
+    fontSize: 12,
+    marginTop: 6,
+    marginLeft: 4,
+    fontWeight: "400",
+  },
+  eyeIcon: {
+    padding: 4,
+  },
+  signInButton: {
+    backgroundColor: "#00B894",
+    borderRadius: 12,
+    paddingVertical: 16,
+    paddingHorizontal: 24,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    marginTop: 16,
+    elevation: 3,
+    shadowColor: "#00B894",
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.25,
+    shadowRadius: 3.84,
+  },
+  signInButtonDisabled: {
+    backgroundColor: "#CCCCCC",
+    elevation: 0,
+    shadowOpacity: 0,
+    opacity: 0.6,
+  },
+  signInButtonText: {
+    fontSize: 18,
+    fontWeight: "600",
+    color: "#fff",
+    marginRight: 8,
+  },
+  signInButtonTextDisabled: {
+    color: "#888",
+  },
+  divider: {
+    flexDirection: "row",
+    alignItems: "center",
+    marginVertical: 24,
+  },
+  dividerLine: {
+    flex: 1,
+    height: 1,
+    backgroundColor: "#E0E0E0",
+  },
+  dividerText: {
+    fontSize: 14,
+    color: "#AAA",
+    marginHorizontal: 16,
+  },
+  socialContainer: {
+    flexDirection: "row",
+    justifyContent: "center",
+    gap: 20,
+    marginBottom: 40,
+  },
+  socialButton: {
+    width: 56,
+    height: 56,
+    borderRadius: 28,
+    backgroundColor: "#FFFFFF",
+    alignItems: "center",
+    justifyContent: "center",
+    borderWidth: 1,
+    borderColor: "#E0E0E0",
+    elevation: 2,
+    shadowColor: "#000",
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.1,
+    shadowRadius: 2.22,
+  },
+  footer: {
+    flexDirection: "row",
+    justifyContent: "center",
+    alignItems: "center",
+    marginBottom: 16,
+  },
+  footerText: {
+    fontSize: 16,
+    color: "#888",
+  },
+  signUpText: {
+    fontSize: 16,
+    color: "#00B894",
+    fontWeight: "600",
+  },
+  forgotPasswordText: {
+    fontSize: 16,
+    color: "#00B894",
+    textAlign: "center",
+    textDecorationLine: "underline",
+  },
+  // OTP specific styles
+  otpContainer: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    marginBottom: 16,
+    paddingHorizontal: 10,
+  },
+  otpInput: {
+    width: 42,
+    height: 55,
+    borderRadius: 12,
+    backgroundColor: "#FFFFFF",
+    borderWidth: 2,
+    borderColor: "#E0E0E0",
+    fontSize: 24,
+    fontWeight: "600",
+    color: "#333",
+    textAlign: "center",
+    shadowColor: "#000",
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.06,
+    shadowRadius: 2,
+    elevation: 1,
+  },
+  otpInputFilled: {
+    borderColor: "#00B894",
+    backgroundColor: "#F0FBF8",
+  },
+  otpInputError: {
+    borderColor: "#FF6B6B",
+    backgroundColor: "#FFF5F5",
+  },
+  resendContainer: {
+    alignItems: "center",
+    marginBottom: 24,
+  },
+  timerText: {
+    fontSize: 14,
+    color: "#AAA",
+    fontWeight: "500",
+  },
+  resendText: {
+    fontSize: 16,
+    color: "#00B894",
+    fontWeight: "600",
+    textDecorationLine: "underline",
+  },
+});
